@@ -2507,6 +2507,18 @@
       },
       "versions": [
         {
+          "version": "1.3.0",
+          "publishTimestamp": 1796053971,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/ayuan-center-device-link",
+            "commit": "987f0a1fa21ebf53ae528517e58824b2358a71a3"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
           "version": "1.2.22",
           "publishTimestamp": 1796052415,
           "source": {
