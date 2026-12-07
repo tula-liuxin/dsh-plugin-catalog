@@ -2474,6 +2474,15 @@
       },
       "versions": [
         {
+          "version": "0.2.9",
+          "publishTimestamp": 1796628059,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/leo-wechat-context",
+            "commit": "1b652fa06e7390f8fb4f99c754c795d1175061c8"
+          }
+        },
+        {
           "version": "0.2.8",
           "publishTimestamp": 1795570136,
           "source": {
