@@ -771,6 +771,18 @@
       },
       "versions": [
         {
+          "version": "2.4.53",
+          "publishTimestamp": 1796895081,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/leo-status",
+            "commit": "b2c3c018ec4acd7fac34a9e5810286aee275ff9a"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
           "version": "2.4.52",
           "publishTimestamp": 1796602104,
           "source": {
