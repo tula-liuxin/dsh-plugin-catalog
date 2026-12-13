@@ -435,6 +435,18 @@
       },
       "versions": [
         {
+          "version": "0.3.9",
+          "publishTimestamp": 1797191870,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/dsh-dev-context",
+            "commit": "d161bdcc3d872ccf4584412a3ca26e401b0eb17b"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        },
+        {
           "version": "0.3.8",
           "publishTimestamp": 1795570354,
           "source": {
