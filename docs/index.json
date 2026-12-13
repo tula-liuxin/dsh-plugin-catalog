@@ -2045,6 +2045,18 @@
       },
       "versions": [
         {
+          "version": "0.2.14",
+          "publishTimestamp": 1797144109,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/dsh-voice-ayuan",
+            "commit": "1212f87fa3f0a11165b448ff8097539ead4417a7"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
           "version": "0.2.13",
           "publishTimestamp": 1793414990,
           "source": {
