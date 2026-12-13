@@ -143,6 +143,19 @@
       },
       "versions": [
         {
+          "version": "0.2.13",
+          "publishTimestamp": 1797168862,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/dsh-center",
+            "commit": "52ad7a944f733c52b2201b18772063617febd007",
+            "path": "plugin"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
           "version": "0.2.12",
           "publishTimestamp": 1796053827,
           "source": {
