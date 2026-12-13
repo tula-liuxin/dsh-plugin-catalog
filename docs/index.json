@@ -27,6 +27,18 @@
       },
       "versions": [
         {
+          "version": "0.5.9",
+          "publishTimestamp": 1797193350,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/dsh-conversation-companion",
+            "commit": "79b78f7c91ff0a1e3661739a0928a407161b77c4"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
           "version": "0.5.8",
           "publishTimestamp": 1793381259,
           "source": {
