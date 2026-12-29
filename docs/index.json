@@ -3052,6 +3052,18 @@
       "author": "Leo",
       "versions": [
         {
+          "version": "0.3.2",
+          "publishTimestamp": 1798583823,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/dsh-sa",
+            "commit": "8414451d87179c4c04943fa4b3a43ce9d83e21b7"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
           "version": "0.3.1",
           "publishTimestamp": 1794356324,
           "source": {
