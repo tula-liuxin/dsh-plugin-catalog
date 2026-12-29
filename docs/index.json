@@ -708,6 +708,18 @@
       },
       "versions": [
         {
+          "version": "0.1.13",
+          "publishTimestamp": 1798583918,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/my-dsh-ui",
+            "commit": "9945157ff362b1fab0aa495437bd5b66dc2c78bc"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
           "version": "0.1.12",
           "publishTimestamp": 1797247689,
           "source": {
