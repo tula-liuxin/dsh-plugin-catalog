@@ -2776,6 +2776,18 @@
       "author": "tula-liuxin",
       "versions": [
         {
+          "version": "0.1.12",
+          "publishTimestamp": 1798584291,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/dsh-btw",
+            "commit": "46e90a5d4b756a52bd39db5b45caf76054cf02fb"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5"
+          }
+        },
+        {
           "version": "0.1.11",
           "publishTimestamp": 1797248837,
           "source": {
