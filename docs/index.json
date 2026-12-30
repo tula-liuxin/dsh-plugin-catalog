@@ -2616,6 +2616,18 @@
       "author": "leo",
       "versions": [
         {
+          "version": "0.1.14",
+          "publishTimestamp": 1798589673,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tula-liuxin/asr-local",
+            "commit": "bb52fb0229665a094f9761ab5b1297b39528e2b0"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3"
+          }
+        },
+        {
           "version": "0.1.13",
           "publishTimestamp": 1798509969,
           "source": {
